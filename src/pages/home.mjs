@@ -125,9 +125,9 @@ function intro() {
       </div>
     </div>
     <div class="cols__media cols__media--stack cols__media--fill reveal">
-      <img src="${rel(d, '/assets/img/about/onsite.jpg')}" alt="RetroHof tradesperson working on site" width="1400" height="1000" loading="lazy">
-      <img src="${rel(d, '/assets/img/about/tools.jpg')}" alt="Organised tool kit ready for a maintenance visit" width="1400" height="1000" loading="lazy">
-      <img src="${rel(d, '/assets/img/misc/trust.jpg')}" alt="Handshake at the end of a completed job" width="1200" height="800" loading="lazy">
+      <img src="${rel(d, '/assets/img/about/onsite.jpg')}" alt="Worker in a yellow hard hat cutting metal" width="1400" height="1000" loading="lazy">
+      <img src="${rel(d, '/assets/img/about/tools.jpg')}" alt="Open compartments of screws and fittings" width="1400" height="1000" loading="lazy">
+      <img src="${rel(d, '/assets/img/misc/trust.jpg')}" alt="Four people gripping one another’s wrists in a circle" width="1200" height="800" loading="lazy">
     </div>
   </div>
 </section>`;
@@ -155,7 +155,7 @@ function whySection() {
 <section class="sec sec--dark">
   <div class="wrap cols cols--2 cols--5-7 cols--media-first">
     <div class="cols__media cols__media--fill reveal">
-      <img src="${rel(d, '/assets/img/about/survey.jpg')}" alt="Supervisor carrying out a property condition survey" width="1400" height="1000" loading="lazy">
+      <img src="${rel(d, '/assets/img/about/survey.jpg')}" alt="Worker in a white hard hat and high-visibility vest" width="1400" height="1000" loading="lazy">
       <div class="badge-float"><strong>12 mth</strong><span>workmanship guarantee on every job we complete</span></div>
     </div>
     <div>
@@ -282,7 +282,7 @@ function areasSection() {
       </div>
     </div>
     <div class="cols__media cols__media--fill reveal">
-      <img src="${rel(d, '/assets/img/projects/exterior.jpg')}" alt="Detached property after exterior maintenance work" width="1200" height="900" loading="lazy">
+      <img src="${rel(d, '/assets/img/projects/exterior.jpg')}" alt="Stone house with a curved drive and lawn" width="1200" height="900" loading="lazy">
     </div>
   </div>
 </section>`;

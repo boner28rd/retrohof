@@ -95,7 +95,7 @@ export default {
 <section class="sec sec--tint">
   <div class="wrap cols cols--2 cols--5-7 cols--media-first">
     <div class="cols__media cols__media--fill reveal">
-      <img src="${rel(d, '/assets/img/misc/trust.jpg')}" alt="Handshake on completion of a project" width="1200" height="800" loading="lazy">
+      <img src="${rel(d, '/assets/img/misc/trust.jpg')}" alt="Four people gripping one another’s wrists in a circle" width="1200" height="800" loading="lazy">
     </div>
     <div>
       <p class="eyebrow">What you get on every job</p>
