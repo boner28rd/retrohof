@@ -28,7 +28,7 @@ export const projects = [
     location: 'Walton-on-Thames, Surrey',
     duration: '11 working days',
     image: '/assets/img/projects/kitchen.jpg',
-    imageAlt: 'Modern fitted kitchen after replacement',
+    imageAlt: 'Kitchen with white cabinets and a gas hob',
     summary:
       'Strip-out of a dated kitchen, re-plastering, new units and worktops, with the plumbing and electrics brought up to current standards.',
     scope: [
@@ -51,7 +51,7 @@ export const projects = [
     location: 'Esher, Surrey',
     duration: '8 working days',
     image: '/assets/img/projects/bathroom.jpg',
-    imageAlt: 'Newly fitted bathroom with a walk-in shower',
+    imageAlt: 'Bathroom with a glass shower screen and double vanity',
     summary:
       'A tired family bathroom converted to a level-access shower with full tanking, underfloor heating and improved ventilation.',
     scope: [
@@ -74,7 +74,7 @@ export const projects = [
     location: 'Hersham, Surrey',
     duration: '6 working days',
     image: '/assets/img/projects/void.jpg',
-    imageAlt: 'Empty flat prepared for redecoration between tenancies',
+    imageAlt: 'Ladder and paint supplies beside a bare wall',
     summary:
       'Clean, repair and redecorate between tenancies, completed inside a week so the property could be re-marketed without losing a month of rent.',
     scope: [
@@ -97,7 +97,7 @@ export const projects = [
     location: 'Tunbridge Wells, Kent',
     duration: '3 weeks',
     image: '/assets/img/projects/stairwell.jpg',
-    imageAlt: 'Freshly decorated communal stairwell with new lighting',
+    imageAlt: 'Open timber staircase with black metal railings',
     summary:
       'Redecoration of the common parts of a twelve-flat block, carried out in phases so residents always had a safe, lit route in and out.',
     scope: [
@@ -120,7 +120,7 @@ export const projects = [
     location: 'Cobham, Surrey',
     duration: '5 working days',
     image: '/assets/img/projects/roofline.jpg',
-    imageAlt: 'Roofline and guttering works to a pitched roof',
+    imageAlt: 'House under construction with a pitched roof',
     summary:
       'Rotten timber roofline replaced in full-height uPVC, resolving long-standing damp to two upstairs bedrooms.',
     scope: [
@@ -143,7 +143,7 @@ export const projects = [
     location: 'Thames Ditton, Surrey',
     duration: '4 days, then monthly',
     image: '/assets/img/projects/garden.jpg',
-    imageAlt: 'Restored garden with planted beds and clear paths',
+    imageAlt: 'Raised planting bed filled with leafy greens',
     summary:
       'A garden left for three years cleared back to its structure, then put on a scheduled maintenance visit so it stays that way.',
     scope: [
@@ -166,7 +166,7 @@ export const projects = [
     location: 'Kingston upon Thames',
     duration: '2 weeks',
     image: '/assets/img/projects/office.jpg',
-    imageAlt: 'Refreshed open-plan office interior',
+    imageAlt: 'Meeting table in a room with full-height windows',
     summary:
       'An open-plan office reconfigured with two meeting rooms, new lighting and data points, worked evenings and weekends to avoid downtime.',
     scope: [
@@ -189,7 +189,7 @@ export const projects = [
     location: 'Brighton, East Sussex',
     duration: '9 working days',
     image: '/assets/img/projects/riser.jpg',
-    imageAlt: 'Renewed copper pipework in a service riser',
+    imageAlt: 'Pipes and meters mounted on a brick wall',
     summary:
       'Failing communal pipework in a service riser renewed after a third leak in eighteen months, with isolation valves added at each floor.',
     scope: [
@@ -212,7 +212,7 @@ export const projects = [
     location: 'Poole, Dorset',
     duration: '12 working days',
     image: '/assets/img/projects/exterior.jpg',
-    imageAlt: 'Detached house after exterior redecoration',
+    imageAlt: 'Stone house with a curved drive and lawn',
     summary:
       'Render, joinery and roofline prepared and repainted, with rot repairs to two window frames carried out before decoration.',
     scope: [
@@ -235,7 +235,7 @@ export const projects = [
     location: 'Welwyn Garden City, Hertfordshire',
     duration: '4 weeks',
     image: '/assets/img/projects/flat.jpg',
-    imageAlt: 'Refurbished living room in a rental flat',
+    imageAlt: 'Living room with a green sofa and houseplants',
     summary:
       'A dated one-bedroom flat brought up to a lettable standard for a first-time landlord, delivered to a fixed price against a written specification.',
     scope: [
@@ -258,7 +258,7 @@ export const projects = [
     location: 'Exeter, Devon',
     duration: '10 working days',
     image: '/assets/img/projects/commercial.jpg',
-    imageAlt: 'Commercial unit stripped back and reinstated to shell condition',
+    imageAlt: 'Empty commercial interior with glazed partitions',
     summary:
       'End-of-lease reinstatement of a retail unit back to shell-and-core, completed against the schedule of dilapidations.',
     scope: [

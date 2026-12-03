@@ -55,7 +55,7 @@ const hub = () => {
       </div>
     </div>
     <div class="cols__media cols__media--fill reveal">
-      <img src="${rel(d, '/assets/img/misc/quote.jpg')}" alt="Tradesperson fitting new joinery during a managed refurbishment" width="1400" height="1000" loading="lazy">
+      <img src="${rel(d, '/assets/img/misc/quote.jpg')}" alt="Worker applying expanding foam below a window frame" width="1400" height="1000" loading="lazy">
     </div>
   </div>
 </section>`,
