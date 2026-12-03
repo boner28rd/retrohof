@@ -76,15 +76,24 @@
   <div class="hero__slides">
     
     <div class="hero__slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 3">
-      <img class="hero__img" src="./assets/img/hero/hero-1.jpg" alt="" width="1920" height="1080" fetchpriority="high">
+      <picture>
+        <source type="image/webp" srcset="./assets/img/hero/hero-1-768.webp 768w, ./assets/img/hero/hero-1-1280.webp 1280w, ./assets/img/hero/hero-1-1800.webp 1800w" sizes="100vw">
+        <img class="hero__img" src="./assets/img/hero/hero-1.jpg" alt="" width="1800" height="1013" fetchpriority="high">
+      </picture>
       <div class="hero__scrim"></div>
     </div>
     <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="2 of 3">
-      <img class="hero__img" src="./assets/img/hero/hero-2.jpg" alt="" width="1920" height="1080" loading="lazy">
+      <picture>
+        <source type="image/webp" srcset="./assets/img/hero/hero-2-768.webp 768w, ./assets/img/hero/hero-2-1280.webp 1280w, ./assets/img/hero/hero-2-1800.webp 1800w" sizes="100vw">
+        <img class="hero__img" src="./assets/img/hero/hero-2.jpg" alt="" width="1800" height="1013" loading="lazy">
+      </picture>
       <div class="hero__scrim"></div>
     </div>
     <div class="hero__slide" role="group" aria-roledescription="slide" aria-label="3 of 3">
-      <img class="hero__img" src="./assets/img/hero/hero-3.jpg" alt="" width="1920" height="1080" loading="lazy">
+      <picture>
+        <source type="image/webp" srcset="./assets/img/hero/hero-3-768.webp 768w, ./assets/img/hero/hero-3-1280.webp 1280w, ./assets/img/hero/hero-3-1800.webp 1800w" sizes="100vw">
+        <img class="hero__img" src="./assets/img/hero/hero-3.jpg" alt="" width="1800" height="1013" loading="lazy">
+      </picture>
       <div class="hero__scrim"></div>
     </div>
     <div class="hero__body">
@@ -173,7 +182,10 @@
     <div class="svc-grid">
 <article class="svc-card">
   <a class="svc-card__media" href="./services/handyman-repairs/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/handyman.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/handyman-480.webp 480w, ./assets/img/services/handyman-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/handyman.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0 5.3 5.3L21 13l-8 8a2.8 2.8 0 0 1-4-4l8-8Z"/><path d="M6.5 6.5 3 3l2-2 3.5 3.5"/><path d="m9 9-6 6a2.8 2.8 0 0 0 4 4l6-6"/></svg></span>
@@ -184,7 +196,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/painting-decorating/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/painting.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/painting-480.webp 480w, ./assets/img/services/painting-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/painting.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 3h13a1 1 0 0 1 1 1v4a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Z"/><path d="M18 6h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1h-7v3"/><path d="M10 14h4v6a2 2 0 0 1-4 0v-6Z"/></svg></span>
@@ -195,7 +210,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/carpentry-joinery/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/carpentry.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/carpentry-480.webp 480w, ./assets/img/services/carpentry-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/carpentry.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 7h14l4 4-4 4"/><path d="m3 7 2 3 2-3 2 3 2-3 2 3 2-3"/><path d="M3 7v10a2 2 0 0 0 2 2h6"/></svg></span>
@@ -206,7 +224,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/roofing-guttering/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/roofing.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/roofing-480.webp 480w, ./assets/img/services/roofing-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/roofing.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m2 11 10-7 10 7"/><path d="M5 9v11h14V9"/><path d="M9 20v-6h6v6"/></svg></span>
@@ -217,7 +238,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/plumbing-heating/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/plumbing.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/plumbing-480.webp 480w, ./assets/img/services/plumbing-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/plumbing.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 3v6a4 4 0 0 0 4 4h4"/><path d="M4 3h4"/><path d="M14 10h6v6h-6z"/><path d="M17 16v5"/><path d="M15 21h4"/></svg></span>
@@ -228,7 +252,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/electrical/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/electrical.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/electrical-480.webp 480w, ./assets/img/services/electrical-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/electrical.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></svg></span>
@@ -239,7 +266,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/gardening-grounds/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/grounds.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/grounds-480.webp 480w, ./assets/img/services/grounds-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/grounds.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 20A7 7 0 0 1 4 13c0-6 7-10 16-10 0 9-4 16-10 16Z"/><path d="M4 21c2-6 6-9 11-11"/></svg></span>
@@ -250,7 +280,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/cleaning-waste/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/cleaning.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/cleaning-480.webp 480w, ./assets/img/services/cleaning-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/cleaning.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2.5 14 9l6.5 2-6.5 2-2 6.5L10 13l-6.5-2L10 9l2-6.5Z"/><path d="M19 3v3M17.5 4.5h3"/></svg></span>
@@ -261,7 +294,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/refurbishment/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/refurbishment.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/refurbishment-480.webp 480w, ./assets/img/services/refurbishment-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/refurbishment.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1V10Z"/></svg></span>
@@ -272,7 +308,10 @@
 </article>
 <article class="svc-card">
   <a class="svc-card__media" href="./services/emergency-callout/" tabindex="-1" aria-hidden="true">
-    <img src="./assets/img/services/emergency.jpg" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="./assets/img/services/emergency-480.webp 480w, ./assets/img/services/emergency-768.webp 768w" sizes="auto, 100vw">
+      <img src="./assets/img/services/emergency.jpg" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon"><svg class="ico" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2 4 5v6c0 5 3.5 9 8 11 4.5-2 8-6 8-11V5l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span>

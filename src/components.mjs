@@ -39,7 +39,10 @@ export function serviceCard(d, s, { featured = false } = {}) {
   return `
 <article class="svc-card${featured ? ' svc-card--featured' : ''}">
   <a class="svc-card__media" href="${rel(d, `/services/${s.slug}`)}" tabindex="-1" aria-hidden="true">
-    <img src="${rel(d, s.image)}" alt="" width="1200" height="900" loading="lazy">
+    <picture>
+      <source type="image/webp" srcset="${[480, 768].map((width) => `${rel(d, s.image.replace('.jpg', `-${width}.webp`))} ${width}w`).join(', ')}" sizes="auto, 100vw">
+      <img src="${rel(d, s.image)}" alt="" width="960" height="720" loading="lazy">
+    </picture>
   </a>
   <div class="svc-card__body">
     <span class="svc-card__icon">${icon(s.icon, { size: 26 })}</span>

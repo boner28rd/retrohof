@@ -46,7 +46,10 @@ function heroSection() {
       .map(
         (s, i) => `
     <div class="hero__slide${i === 0 ? ' is-active' : ''}" role="group" aria-roledescription="slide" aria-label="${i + 1} of ${slides.length}">
-      <img class="hero__img" src="${rel(d, s.img)}" alt="" width="1920" height="1080" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>
+      <picture>
+        <source type="image/webp" srcset="${[768, 1280, 1800].map((width) => `${rel(d, s.img.replace('.jpg', `-${width}.webp`))} ${width}w`).join(', ')}" sizes="100vw">
+        <img class="hero__img" src="${rel(d, s.img)}" alt="" width="1800" height="1013" ${i === 0 ? 'fetchpriority="high"' : 'loading="lazy"'}>
+      </picture>
       <div class="hero__scrim"></div>
     </div>`,
       )
