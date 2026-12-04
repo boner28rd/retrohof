@@ -292,9 +292,9 @@ export default {
   url: '/',
   file: 'index.html',
   depth: 0,
-  title: `Property Maintenance | Surrey & Southern England | ${site.legalName}`,
+  title: `Property Maintenance | Surrey & Southern England | ${site.name}`,
   description:
-    'RetroHof provides multi-trade property maintenance across southern England, from our Surrey base — repairs, decorating, roofing, plumbing, electrical work and full refurbishments. Fixed prices, fully insured, 12-month guarantee.',
+    'We handle repairs, decorating, roofing, plumbing, electrical work and refurbishments across Surrey and southern England.',
   ogImage: '/assets/img/hero/hero-1.jpg',
   body: [
     heroSection(),
