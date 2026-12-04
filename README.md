@@ -115,6 +115,38 @@ Colours and logos were kept deliberately; everything else is new.
 
 ### retrohof.co.uk (SmarterASP.NET, IIS) — the live host
 
+#### From Git: the `deploy` branch
+
+Every push to `main` runs `.github/workflows/deploy-branch.yml`, which stages
+the IIS payload (`tools/stage.mjs --host=iis`) and commits it to the `deploy`
+branch. That branch holds only the published site — pages, assets and
+`web.config` — so SmarterASP.NET can pull it straight into the web root.
+Never commit to `deploy` by hand; each run replaces its contents.
+
+The workflow publishes the committed output and does not rebuild, so run
+`node tools/build.mjs` and commit the result before merging, as before.
+
+SmarterASP.NET control panel → the site's Git deployment:
+
+| Field | Value |
+| --- | --- |
+| Target Repository | `boner28rd/retrohof` |
+| Git Branch | `deploy` |
+| Deployment Key | Personal Access Token, left **empty** (the repo is public) |
+| Build Command | blank |
+| Start Command | blank |
+| Create Deploy Hook | optional, see below |
+
+Without a hook, press **Deploy Now** after the workflow has run. With one, put
+the hook URL in the repository secret `SMARTERASP_DEPLOY_HOOK` (Settings →
+Secrets and variables → Actions), and the workflow calls it after each publish.
+Do not add the hook as a GitHub webhook as well: that fires on the push to
+`main` too, before `deploy` has been updated.
+
+To republish without a change, run the workflow from the Actions tab.
+
+#### By hand: Web Deploy
+
 Published with **Web Deploy** (`msdeploy`), using the MSDeploy entry from the
 hosting publish profile.
 
