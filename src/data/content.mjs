@@ -209,28 +209,6 @@ export const stats = [
 ];
 
 // ---------------------------------------------------------------------------
-// PLACEHOLDER TESTIMONIALS — replace with real, attributable client feedback
-// before publishing, or delete this array and the section disappears from the
-// home page. They deliberately carry no personal names: do not add invented
-// ones. Real reviews only.
+// Add client testimonials only after receiving publication permission.
 // ---------------------------------------------------------------------------
-export const testimonials = [
-  {
-    quote:
-      'Sample testimonial. Replace this with a real client quote before the site goes live — a short, specific comment about a job you actually completed works far better than anything generic.',
-    attribution: 'Homeowner, Walton-on-Thames',
-    placeholder: true,
-  },
-  {
-    quote:
-      'Sample testimonial. Ask two or three of your regular landlords or agents for a sentence about response times or void turnarounds, and use their words here with their permission.',
-    attribution: 'Lettings manager, Surrey',
-    placeholder: true,
-  },
-  {
-    quote:
-      'Sample testimonial. If you collect Google or Checkatrade reviews, quote those here and link to the profile so visitors can verify them independently.',
-    attribution: 'Property management company, Kent',
-    placeholder: true,
-  },
-];
+export const testimonials = [];
