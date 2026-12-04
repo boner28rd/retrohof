@@ -220,7 +220,8 @@ a.topbar__item:hover { color: #fff; }
   }
   body.nav-open .nav { transform: translateX(0); }
   body.nav-open { overflow: hidden; }
-  body.nav-open::after {
+  /* Keep the backdrop in the same stacking context as the drawer. */
+  body.nav-open .masthead::after {
     content: ''; position: fixed; inset: 0; background: rgba(15, 19, 23, .45); z-index: 94;
   }
   .nav__list { flex-direction: column; align-items: stretch; gap: 0; }
