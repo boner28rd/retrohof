@@ -77,5 +77,5 @@ jobs:
       # from SmarterASP's "Create Deploy Hook" and each publish deploys at once.
       # Without it, press "Deploy Now" in the SmarterASP control panel.
       - name: Trigger the SmarterASP deploy hook
-        if: steps.commit.outputs.changed == 'true' && env.HOOK != ''
-        run: curl -fsS -X POST "$HOOK" -o /dev/null -w "Deploy hook answered HTTP %{http_code}\n"
+        if: (steps.commit.outputs.changed == 'true' || github.event_name == 'workflow_dispatch') && env.HOOK != ''
+        run: curl -fsS --data "" "$HOOK" -o /dev/null -w "Deploy hook answered HTTP %{http_code}\n"
