@@ -12,7 +12,7 @@
 // otherwise serve the other's file as a public static download: web.config is
 // IIS-only, _headers is Cloudflare-only, .nojekyll is GitHub Pages-only.
 // ---------------------------------------------------------------------------
-import { readdir, mkdir, copyFile, rm, stat } from 'node:fs/promises';
+import { readdir, mkdir, copyFile, readFile, writeFile, rm, stat } from 'node:fs/promises';
 import { join, dirname, relative } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -63,10 +63,19 @@ export async function stage({ host = 'cloudflare', out = 'dist' } = {}) {
 
   let bytes = 0;
   for (const f of files) {
-    const dest = join(dir, relative(ROOT, f));
+    const path = relative(ROOT, f);
+    const dest = join(dir, path);
     await mkdir(dirname(dest), { recursive: true });
-    await copyFile(f, dest);
-    bytes += (await stat(f)).size;
+    if (host === 'iis' && path === '404.html') {
+      // IIS serves this file at the missing URL, which can be at any depth.
+      // Keep fragment links on that document and root only local file paths.
+      const html = await readFile(f, 'utf8');
+      const rooted = html.replace(/ (href|src)="\.\//g, ' $1="/');
+      await writeFile(dest, rooted);
+    } else {
+      await copyFile(f, dest);
+    }
+    bytes += (await stat(dest)).size;
   }
   return { dir, host, count: files.length, bytes };
 }
